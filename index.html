@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LR Partner werden - Lifestyle Team</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Outfit', sans-serif;
+        background-color: #000000;
+        color: #f8fafc;
+      }
+      
+      h1, h2, h3, h4, h5 {
+        font-family: 'Playfair Display', serif;
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333; 
+        border-radius: 10px;
+      }
+      
+      /* Platinum Animations */
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+      }
+      .animate-float {
+        animation: float 8s ease-in-out infinite;
+      }
+      
+      @keyframes glow-white {
+        0%, 100% { box-shadow: 0 0 20px rgba(255, 255, 255, 0.05); }
+        50% { box-shadow: 0 0 40px rgba(255, 255, 255, 0.2); }
+      }
+      .animate-glow {
+        animation: glow-white 4s infinite;
+      }
+
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+      .animate-marquee {
+        animation: marquee 40s linear infinite;
+      }
+      
+      /* Glass Utility - Platinum Edition */
+      .glass {
+        background: rgba(255, 255, 255, 0.02);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      }
+      
+      .glass-card:hover {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(255, 255, 255, 0.2);
+        box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.2.0",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+        "react/": "https://aistudiocdn.com/react@^19.2.0/",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+        "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+      }
+    }
+    </script>
+</head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- Botpress Webchat Scripts -->
+    <script src="https://cdn.botpress.cloud/webchat/v1/inject.js"></script>
+    <script>
+      window.botpressWebChat.init({
+          "composerPlaceholder": "Frag Lina etwas...",
+          "botConversationDescription": "LR Lifestyle Team AI",
+          "botId": "YOUR_BOT_ID", 
+          "hostUrl": "https://cdn.botpress.cloud/webchat/v1",
+          "messagingUrl": "https://messaging.botpress.cloud",
+          "clientId": "YOUR_CLIENT_ID",
+          "webhookId": "YOUR_WEBHOOK_ID",
+          "lazySocket": true,
+          "themeName": "prism",
+          "botName": "Lina AI",
+          "avatarUrl": "https://cdn.dribbble.com/users/1192538/screenshots/11267803/media/4c77c680653d9e2365313d1bd5629c42.png",
+          "frontendVersion": "v1",
+          "useSessionStorage": true,
+          "enableConversationDeletion": true,
+          "theme": "prism",
+          "themeColor": "#000000",
+          "stylesheet": "https://webchat-styler-css.botpress.app/prod/code/d95c2e1f-8c3b-4c5a-9a3b-2f3b3b3b3b3b/v1337/style.css" 
+      });
+    </script>
+  </body>
+</html>
